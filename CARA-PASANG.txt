@@ -1,0 +1,23 @@
+CARA MEMASANG SahabatkuOPS-Web
+
+A. ONLINEKAN (wajib HTTPS, tidak bisa dibuka langsung dengan klik 2x index.html)
+1. Ekstrak zip ini.
+2. Upload SEMUA file ke hosting HTTPS (Netlify, Cloudflare Pages, Firebase Hosting, atau cPanel ber-SSL).
+3. Driver dan OPS harus di ALAMAT/SUBDOMAIN BERBEDA, contoh driver.domainanda.com dan ops.domainanda.com.
+   Kalau satu alamat, login keduanya akan saling terhapus.
+
+B. JADIKAN APLIKASI
+- iPhone/iPad : buka di Safari > tombol Bagikan > "Tambah ke Layar Utama".
+- Android     : buka di Chrome > menu titik tiga > "Instal aplikasi" / "Tambahkan ke layar utama".
+- Laptop      : Chrome/Edge > ikon instal di kolom alamat.
+
+C. IZIN
+Saat diminta, izinkan Kamera, Lokasi, dan Notifikasi.
+
+D. SIMPAN / BAGIKAN GAMBAR
+- iPhone  : pilih "Simpan Gambar" (masuk Foto) atau pilih WhatsApp.
+- Android : gambar masuk folder Download; bagikan lewat menu bagikan HP.
+- Laptop  : gambar terunduh; lampirkan ke WhatsApp Web bila menu bagikan tidak ada.
+
+E. UPDATE
+Upload file baru menimpa yang lama. Pengguna cukup tutup lalu buka lagi aplikasinya.
